@@ -1,0 +1,98 @@
+@charset "utf-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+}
+
+h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    background-color: #333;
+}
+
+.input {
+    padding: 20px 24px;
+    border-radius: 10px;
+}
+
+.todo-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px 0px ;
+}
+
+#btn {
+    padding: 18px 24px;
+    color: #ffffff;
+    background: red;
+    border: 1px solid #333;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-left: 5px;
+}
+
+#btn:hover {
+    background: rgb(211, 2, 2);
+}
+
+#TodoList {
+    flex-direction: column;
+}
+
+ul li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex: 1;
+    padding: 14px 20px;
+    border: 1px solid #333;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    font-size: 20px;
+    box-shadow: 5px 3px 5px 1px #dddddd;
+}
+
+ul li:first-child {
+    margin-top: 20px;
+}
+
+li button {
+    padding: 8px 10px;
+    color: #ffffff;
+    background: red;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 8px;
+}
+
+#AllDelete {
+    padding: 8px 12px;
+    color: #ffffff;
+    background-color: #333;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 3px 3px 5px 1px #dddddd;
+    transition: 0.3s;
+}
+
+#AllDelete:hover {
+    background-color: #111;
+    color: rgb(145, 17, 17);
+}
+
+/* li button:hover {
+
+} */
